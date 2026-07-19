@@ -1,0 +1,15 @@
+{
+  "code": "rubygems",
+  "name": "RubyGems",
+  "path": "/rubygems/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://rubygems.org",
+  "configure": [
+    "gem sources --add {base}/rubygems/ --remove https://rubygems.org/"
+  ],
+  "examples": [
+    "gem install rake"
+  ],
+  "notes": []
+}

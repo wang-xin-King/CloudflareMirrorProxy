@@ -1,0 +1,37 @@
+# CloudflareMirrorProxy 全局配置示例
+# 复制需要的项到项目根目录 wrangler.toml 的 [vars]
+# Secrets 请用: npx wrangler secret put <NAME>
+
+name = "cloudflare-mirror-proxy"
+main = "src/index.ts"
+compatibility_date = "2025-07-12"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# 逗号分隔。留空 = 启用全部镜像源
+# 常用：npm,pypi,crates,github,oci,go,composer,maven
+ENABLED_PROXIES = ""
+
+# 是否转发客户端 Authorization 到上游（OCI Basic 登录始终支持）
+FORWARD_CLIENT_AUTHORIZATION = "false"
+
+# 公网根地址。绑定自定义域名后建议写死
+# 例：https://mirror.example.com
+PUBLIC_BASE_URL = ""
+
+# 访问上游的 User-Agent
+USER_AGENT = "CloudflareMirrorProxy/0.1.0"
+
+# -------- Secrets（不要写进仓库，用 wrangler secret put）--------
+# DOCKERHUB_USERNAME
+# DOCKERHUB_TOKEN
+# GITHUB_TOKEN
+# GHCR_USERNAME
+# GHCR_TOKEN
+# QUAY_USERNAME
+# QUAY_TOKEN
+
+# -------- 自定义域名示例 --------
+# [[routes]]
+# pattern = "mirror.example.com/*"
+# zone_name = "example.com"

@@ -1,0 +1,15 @@
+{
+  "code": "go",
+  "name": "Go modules",
+  "path": "/goproxy/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://proxy.golang.org",
+  "configure": [
+    "export GOPROXY={base}/goproxy,direct"
+  ],
+  "examples": [
+    "go get github.com/gin-gonic/gin@latest"
+  ],
+  "notes": []
+}

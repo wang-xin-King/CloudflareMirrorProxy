@@ -1,0 +1,13 @@
+{
+  "code": "pub",
+  "name": "Dart / Flutter Pub",
+  "path": "/pub/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://pub.dev",
+  "configure": [
+    "export PUB_HOSTED_URL={base}/pub"
+  ],
+  "examples": [],
+  "notes": []
+}

@@ -1,0 +1,19 @@
+{
+  "code": "npm",
+  "name": "npm / yarn / pnpm",
+  "path": "/npm/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://registry.npmjs.org",
+  "configure": [
+    "npm config set registry {base}/npm",
+    "yarn config set npmRegistryServer {base}/npm",
+    "pnpm config set registry {base}/npm"
+  ],
+  "examples": [
+    "npm install lodash"
+  ],
+  "notes": [
+    "package 元数据中的 tarball 会重写到本镜像"
+  ]
+}

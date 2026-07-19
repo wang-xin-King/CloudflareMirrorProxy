@@ -1,0 +1,13 @@
+{
+  "code": "clojars",
+  "name": "Clojars",
+  "path": "/clojars/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://repo.clojars.org",
+  "configure": [
+    "Use repository URL: {base}/clojars/"
+  ],
+  "examples": [],
+  "notes": []
+}

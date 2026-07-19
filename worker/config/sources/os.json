@@ -1,0 +1,24 @@
+{
+  "code": "os",
+  "name": "OS repositories",
+  "path": "/os/{distro}/...",
+  "category": "os",
+  "enabled_by_default": true,
+  "upstream": "https://deb.debian.org/debian",
+  "upstreams": {
+    "debian": "https://deb.debian.org/debian",
+    "ubuntu": "https://archive.ubuntu.com/ubuntu",
+    "alpine": "https://dl-cdn.alpinelinux.org/alpine",
+    "archlinux": "https://geo.mirror.pkgbuild.com",
+    "fedora": "https://download.fedoraproject.org/pub/fedora/linux"
+  },
+  "configure": [
+    "Debian/Ubuntu: deb {base}/os/debian bookworm main",
+    "Alpine: {base}/os/alpine/",
+    "Arch: Server = {base}/os/archlinux/$repo/os/$arch"
+  ],
+  "examples": [],
+  "notes": [
+    "路径格式：/os/{distro}/...，distro 见 config/sources/os.json"
+  ]
+}

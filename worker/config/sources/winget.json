@@ -1,0 +1,13 @@
+{
+  "code": "winget",
+  "name": "WinGet",
+  "path": "/winget/",
+  "category": "os",
+  "enabled_by_default": true,
+  "upstream": "https://cdn.winget.microsoft.com",
+  "configure": [
+    "Use source URL under {base}/winget/"
+  ],
+  "examples": [],
+  "notes": []
+}

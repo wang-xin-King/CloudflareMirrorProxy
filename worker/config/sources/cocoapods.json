@@ -1,0 +1,13 @@
+{
+  "code": "cocoapods",
+  "name": "CocoaPods",
+  "path": "/cocoapods/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://cdn.cocoapods.org",
+  "configure": [
+    "# CDN: {base}/cocoapods"
+  ],
+  "examples": [],
+  "notes": []
+}

@@ -1,0 +1,13 @@
+{
+  "code": "opam",
+  "name": "opam",
+  "path": "/opam/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://opam.ocaml.org",
+  "configure": [
+    "opam repository set-url default {base}/opam"
+  ],
+  "examples": [],
+  "notes": []
+}

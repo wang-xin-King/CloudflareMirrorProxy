@@ -1,0 +1,15 @@
+{
+  "code": "maven",
+  "name": "Maven Central",
+  "path": "/maven/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://repo.maven.apache.org/maven2",
+  "configure": [
+    "Use repository URL: {base}/maven/"
+  ],
+  "examples": [
+    "<repository><id>cf-mirror</id><url>{base}/maven/</url></repository>"
+  ],
+  "notes": []
+}

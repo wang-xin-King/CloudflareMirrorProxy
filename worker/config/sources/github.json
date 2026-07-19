@@ -1,0 +1,25 @@
+{
+  "code": "github",
+  "name": "GitHub",
+  "path": "/https://github.com/...",
+  "category": "vcs",
+  "enabled_by_default": true,
+  "upstream": "https://github.com",
+  "upstreams": {
+    "github": "https://github.com",
+    "githubRaw": "https://raw.githubusercontent.com",
+    "codeload": "https://codeload.github.com",
+    "api": "https://api.github.com"
+  },
+  "configure": [
+    "git config --global url.\"{base}/https://github.com/\".insteadOf https://github.com/"
+  ],
+  "examples": [
+    "git clone {base}/https://github.com/octocat/Hello-World.git",
+    "curl {base}/https://raw.githubusercontent.com/octocat/Hello-World/master/README"
+  ],
+  "notes": [
+    "仅允许代理 GitHub 白名单 host，不是开放代理",
+    "建议配置 GITHUB_TOKEN 提高 api.github.com 限额"
+  ]
+}

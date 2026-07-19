@@ -1,0 +1,15 @@
+{
+  "code": "nvm",
+  "name": "NVM / Node.js dist",
+  "path": "/nvm/",
+  "category": "toolchain",
+  "enabled_by_default": true,
+  "upstream": "https://nodejs.org/dist",
+  "configure": [
+    "export NVM_NODEJS_ORG_MIRROR={base}/nvm"
+  ],
+  "examples": [
+    "nvm install 20"
+  ],
+  "notes": []
+}

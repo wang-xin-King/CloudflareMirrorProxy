@@ -1,0 +1,13 @@
+{
+  "code": "elpa",
+  "name": "GNU ELPA",
+  "path": "/elpa/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://elpa.gnu.org/packages",
+  "configure": [
+    "(setq package-archives '((\"gnu\" . \"{base}/elpa/\")))"
+  ],
+  "examples": [],
+  "notes": []
+}

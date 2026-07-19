@@ -1,0 +1,17 @@
+{
+  "code": "nuget",
+  "name": "NuGet",
+  "path": "/nuget/v3/index.json",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://api.nuget.org",
+  "configure": [
+    "dotnet nuget add source {base}/nuget/v3/index.json -n cloudflare-mirror"
+  ],
+  "examples": [
+    "dotnet add package Newtonsoft.Json"
+  ],
+  "notes": [
+    "v3 service index 的 @id 会重写到本镜像"
+  ]
+}

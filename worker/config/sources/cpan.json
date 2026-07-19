@@ -1,0 +1,13 @@
+{
+  "code": "cpan",
+  "name": "CPAN",
+  "path": "/cpan/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://cpan.metacpan.org",
+  "configure": [
+    "cpanm --mirror {base}/cpan --mirror-only Some::Module"
+  ],
+  "examples": [],
+  "notes": []
+}

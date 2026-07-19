@@ -1,0 +1,22 @@
+{
+  "code": "pypi",
+  "name": "PyPI",
+  "path": "/pypi/simple/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://pypi.org/simple",
+  "upstreams": {
+    "simple": "https://pypi.org/simple",
+    "files": "https://files.pythonhosted.org"
+  },
+  "configure": [
+    "pip config set global.index-url {base}/pypi/simple/"
+  ],
+  "examples": [
+    "pip install requests",
+    "pip download pip -d /tmp"
+  ],
+  "notes": [
+    "simple 页面中的文件链接会重写到 /pypi/files/..."
+  ]
+}

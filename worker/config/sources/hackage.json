@@ -1,0 +1,14 @@
+{
+  "code": "hackage",
+  "name": "Hackage",
+  "path": "/hackage/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://hackage.haskell.org",
+  "configure": [
+    "repository mirror",
+    "  url: {base}/hackage"
+  ],
+  "examples": [],
+  "notes": []
+}

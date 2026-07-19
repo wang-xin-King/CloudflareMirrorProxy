@@ -1,0 +1,15 @@
+{
+  "code": "rustup",
+  "name": "Rustup",
+  "path": "/rustup/",
+  "category": "toolchain",
+  "enabled_by_default": true,
+  "upstream": "https://static.rust-lang.org",
+  "configure": [
+    "export RUSTUP_DIST_SERVER={base}/rustup"
+  ],
+  "examples": [
+    "rustup update"
+  ],
+  "notes": []
+}

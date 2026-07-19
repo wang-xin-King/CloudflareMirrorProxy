@@ -1,0 +1,13 @@
+{
+  "code": "julia",
+  "name": "Julia",
+  "path": "/julia/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://pkg.julialang.org",
+  "configure": [
+    "export JULIA_PKG_SERVER={base}/julia"
+  ],
+  "examples": [],
+  "notes": []
+}

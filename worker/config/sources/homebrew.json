@@ -1,0 +1,13 @@
+{
+  "code": "homebrew",
+  "name": "Homebrew bottles",
+  "path": "/homebrew/",
+  "category": "os",
+  "enabled_by_default": true,
+  "upstream": "https://ghcr.io/v2/homebrew/core",
+  "configure": [
+    "export HOMEBREW_BOTTLE_DOMAIN={base}/homebrew"
+  ],
+  "examples": [],
+  "notes": []
+}

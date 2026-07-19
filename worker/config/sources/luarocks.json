@@ -1,0 +1,13 @@
+{
+  "code": "luarocks",
+  "name": "LuaRocks",
+  "path": "/luarocks/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://luarocks.org",
+  "configure": [
+    "luarocks config lua_downloader {base}/luarocks"
+  ],
+  "examples": [],
+  "notes": []
+}

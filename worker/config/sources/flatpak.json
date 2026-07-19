@@ -1,0 +1,13 @@
+{
+  "code": "flatpak",
+  "name": "Flatpak",
+  "path": "/flatpak/",
+  "category": "os",
+  "enabled_by_default": true,
+  "upstream": "https://dl.flathub.org/repo",
+  "configure": [
+    "flatpak remote-modify flathub --url={base}/flatpak"
+  ],
+  "examples": [],
+  "notes": []
+}

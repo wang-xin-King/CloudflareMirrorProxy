@@ -1,0 +1,13 @@
+{
+  "code": "guix",
+  "name": "Guix",
+  "path": "/guix/",
+  "category": "os",
+  "enabled_by_default": true,
+  "upstream": "https://ci.guix.gnu.org",
+  "configure": [
+    "guix build --substitute-urls={base}/guix"
+  ],
+  "examples": [],
+  "notes": []
+}

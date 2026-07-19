@@ -1,0 +1,13 @@
+{
+  "code": "texlive",
+  "name": "TeX Live",
+  "path": "/texlive/",
+  "category": "toolchain",
+  "enabled_by_default": true,
+  "upstream": "https://mirror.ctan.org/systems/texlive/tlnet",
+  "configure": [
+    "tlmgr option repository {base}/texlive"
+  ],
+  "examples": [],
+  "notes": []
+}

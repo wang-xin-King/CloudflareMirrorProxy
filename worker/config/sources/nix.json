@@ -1,0 +1,13 @@
+{
+  "code": "nix",
+  "name": "Nix binary cache",
+  "path": "/nix/",
+  "category": "os",
+  "enabled_by_default": true,
+  "upstream": "https://cache.nixos.org",
+  "configure": [
+    "substituters = {base}/nix"
+  ],
+  "examples": [],
+  "notes": []
+}

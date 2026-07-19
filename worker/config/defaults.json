@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "name": "CloudflareMirrorProxy",
+  "userAgent": "CloudflareMirrorProxy/0.1.0",
+  "forwardClientAuthorization": false,
+  "dockerHubLibraryFallback": "https://mirror.gcr.io",
+  "tokenCacheTtlSeconds": 240,
+  "blobCacheTtlSeconds": 604800,
+  "manifestDigestCacheTtlSeconds": 86400
+}

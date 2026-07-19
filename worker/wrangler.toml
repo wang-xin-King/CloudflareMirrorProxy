@@ -1,0 +1,15 @@
+name = "cloudflare-mirror-proxy"
+main = "src/index.ts"
+compatibility_date = "2025-07-12"
+compatibility_flags = ["nodejs_compat"]
+
+# Docs: ../docs/deploy/03-variables-and-secrets.md
+# Upstreams: config/upstreams.json
+# Per-source: config/sources/*.json
+# Defaults: config/defaults.json
+
+[vars]
+ENABLED_PROXIES = ""
+FORWARD_CLIENT_AUTHORIZATION = "false"
+PUBLIC_BASE_URL = ""
+USER_AGENT = "CloudflareMirrorProxy/0.1.0"

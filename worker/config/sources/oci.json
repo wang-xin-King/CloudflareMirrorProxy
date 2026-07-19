@@ -1,0 +1,32 @@
+{
+  "code": "oci",
+  "name": "Docker / OCI",
+  "path": "/v2/",
+  "category": "container",
+  "enabled_by_default": true,
+  "upstream": "https://registry-1.docker.io",
+  "upstreams": {
+    "dockerHub": "https://registry-1.docker.io",
+    "ghcr": "https://ghcr.io",
+    "quay": "https://quay.io",
+    "kubernetes": "https://registry.k8s.io",
+    "libraryFallback": "https://mirror.gcr.io"
+  },
+  "configure": [
+    "docker pull {host}/nginx",
+    "docker pull {host}/library/nginx:latest",
+    "docker pull {host}/ghcr.io/owner/image:tag",
+    "docker pull {host}/quay.io/prometheus/busybox:latest",
+    "docker pull {host}/registry.k8s.io/pause:3.9"
+  ],
+  "examples": [
+    "docker pull {host}/nginx",
+    "docker login {host}"
+  ],
+  "notes": [
+    "支持 /v2/.../manifests|blobs|tags|referrers",
+    "官方 library/* 在 Docker Hub 限流时可回退 mirror.gcr.io",
+    "建议配置 DOCKERHUB_USERNAME/TOKEN 与 GITHUB_TOKEN",
+    "超大 layer 可能受 Workers CPU/时长限制"
+  ]
+}

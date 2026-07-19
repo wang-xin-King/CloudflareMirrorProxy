@@ -1,0 +1,24 @@
+{
+  "code": "crates",
+  "name": "crates.io",
+  "path": "/crates-index/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://index.crates.io",
+  "upstreams": {
+    "index": "https://index.crates.io",
+    "api": "https://crates.io"
+  },
+  "configure": [
+    "[source.crates-io]",
+    "replace-with = \"cloudflare-mirror\"",
+    "[source.cloudflare-mirror]",
+    "registry = \"sparse+{base}/crates-index/\""
+  ],
+  "examples": [
+    "cargo add serde"
+  ],
+  "notes": [
+    "sparse index 的 config.json 会把 dl/api 指回本镜像"
+  ]
+}

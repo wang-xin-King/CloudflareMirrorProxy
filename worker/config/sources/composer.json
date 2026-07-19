@@ -1,0 +1,17 @@
+{
+  "code": "composer",
+  "name": "Composer / Packagist",
+  "path": "/composer/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://repo.packagist.org",
+  "configure": [
+    "composer config -g repos.packagist composer {base}/composer"
+  ],
+  "examples": [
+    "composer require monolog/monolog"
+  ],
+  "notes": [
+    "dist URL 会尽量改写为可经本镜像代理的地址"
+  ]
+}

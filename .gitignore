@@ -1,0 +1,11 @@
+node_modules/
+worker/node_modules/
+worker/dist/
+worker/.wrangler/
+worker/.wrangler-dist/
+.wrangler/
+dist/
+*.log
+.DS_Store
+.env
+.env.*

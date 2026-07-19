@@ -1,0 +1,14 @@
+{
+  "name": "cloudflare-mirror-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent multi-source package mirror proxy for Cloudflare Workers",
+  "scripts": {
+    "worker:install": "npm --prefix worker install",
+    "dev": "npm --prefix worker run dev",
+    "deploy": "npm --prefix worker run deploy",
+    "check": "npm --prefix worker run check",
+    "test": "npm --prefix worker test",
+    "pack": "npm --prefix worker run pack"
+  }
+}

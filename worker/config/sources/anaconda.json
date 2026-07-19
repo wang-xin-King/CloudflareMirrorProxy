@@ -1,0 +1,13 @@
+{
+  "code": "anaconda",
+  "name": "Anaconda / Conda",
+  "path": "/anaconda/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://repo.anaconda.com/pkgs",
+  "configure": [
+    "conda config --add default_channels {base}/anaconda"
+  ],
+  "examples": [],
+  "notes": []
+}

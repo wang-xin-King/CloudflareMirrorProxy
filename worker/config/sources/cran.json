@@ -1,0 +1,13 @@
+{
+  "code": "cran",
+  "name": "CRAN",
+  "path": "/cran/",
+  "category": "language",
+  "enabled_by_default": true,
+  "upstream": "https://cloud.r-project.org",
+  "configure": [
+    "options(repos = c(CRAN = \"{base}/cran\"))"
+  ],
+  "examples": [],
+  "notes": []
+}
